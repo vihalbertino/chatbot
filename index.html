@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <!-- Elemento visual. Ponto de entrada para autenticação futura (data-auth="guest"). -->
+    <button id="profile-btn" class="profile-btn" type="button" aria-label="Perfil" data-auth="guest">K</button>
+  </header>
+
+  <main id="chat" class="chat" aria-live="polite">
+    <div id="messages" class="messages"></div>
+  </main>
+
+  <footer class="composer-wrap">
+    <div class="composer">
+      <textarea id="input" rows="1" placeholder="Digite sua mensagem..." aria-label="Mensagem"></textarea>
+      <button id="send" class="send-btn" type="button" aria-label="Enviar mensagem">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
